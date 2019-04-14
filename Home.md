@@ -1,4 +1,4 @@
-# Welcome to the unofficial 3utools developer / reversing wiki!
+# Unofficial 3utools developer / reversing wiki!
 
 ***
 
